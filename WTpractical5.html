@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    /* Basic Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Header / Hero */
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+
+    /* Navigation */
+    nav {
+      background: white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      font-weight: bold;
+      color: #004080;
+      padding: 5px 10px;
+    }
+    nav ul li a:hover {
+      background: #004080;
+      color: white;
+      border-radius: 4px;
+    }
+
+    /* Main content container */
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #004080;
+      border-bottom: 2px solid #004080;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* About / Profile */
+    .about {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .about .profile-pic {
+      flex: 0 0 200px;
+    }
+    .about .profile-pic img {
+      border-radius: 50%;
+    }
+    .about .bio {
+      flex: 1;
+    }
+
+    /* Skills / Experience / Education lists */
+    .skills-list, .experience-list, .education-list, .project-list {
+      list-style: none;
+    }
+    .skills-list li, .experience-list li, .education-list li, .project-list li {
+      margin-bottom: 10px;
+    }
+
+    /* Projects / Portfolio */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: white;
+      border-radius: 4px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .project-card img {
+      display: block;
+    }
+    .project-card .project-info {
+      padding: 15px;
+    }
+    .project-card .project-info h3 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    .project-card .project-info p {
+      font-size: 0.95rem;
+    }
+
+    /* Contact / Footer */
+    .contact {
+      text-align: center;
+    }
+    .contact a {
+      display: inline-block;
+      margin: 5px 10px;
+      padding: 10px 15px;
+      border: 2px solid #004080;
+      border-radius: 4px;
+      color: #004080;
+    }
+    .contact a:hover {
+      background: #004080;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      background: #004080;
+      color: white;
+    }
+
+    /* Responsive / Media Queries */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about .bio {
+        margin-top: 20px;
+      }
+    }
+    @media (max-width: 480px) {
+      nav ul {
+        flex-direction: column;
+      }
+      nav ul li {
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yusuf Hashmi</h1>
+    <p>Data Analyst | Python/SQL Enthusiast</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <div class="profile-pic">
+          <img src="https://static.vecteezy.com/system/resources/thumbnails/043/900/708/small/user-profile-icon-illustration-vector.jpg" alt="Profile Picture">
+        </div>
+        <div class="bio">
+          <p>Hello! I am Yusuf Hashmi, a passionate about python and sql to make you manage your data efficiently. I enjoy learning new technologies and continuously improving my skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5, CSS3, JavaScript (ES6+)</li>
+        <li>Responsive Web Design (Flexbox, Grid)</li>
+        <li>React.js / Vue.js</li>
+        <li>Version Control: Git & GitHub</li>
+        <li>UI/UX Design Basics, Figma</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-info">
+            <h3>Project One</h3>
+            <p>A web app for managing tasks with drag-and-drop functionality and real time updates.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://via.placeholder.com/400x200" alt="Project 2">
+          <div class="project-info">
+            <h3>Project Two</h3>
+            <p>Portfolio website built using HTML, CSS, and JavaScript with smooth scroll and animations.</p>
+          </div>
+        </div>
+        <!-- Add more project cards similarly -->
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience & Education</h2>
+      <ul class="experience-list">
+        <li><strong>Frontend Developer Intern</strong> – XYZ Company (Jun 2023 – Dec 2023)</li>
+        <li><strong>Junior Web Developer</strong> – ABC Firm (Jan 2024 – Present)</li>
+      </ul>
+      <h2>Education</h2>
+      <ul class="education-list">
+        <li>Bachelor of Science in Computer Science, University Name (2020 – 2024)</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact">
+        <a href="mailto:john.doe@example.com">Email Me</a>
+        <a href="https://www.linkedin.com/in/johndoe" target="_blank">LinkedIn</a>
+        <a href="https://github.com/johndoe" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Yusuf Hashmi. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
